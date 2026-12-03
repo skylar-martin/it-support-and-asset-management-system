@@ -43,6 +43,7 @@ CREATE TABLE employees (
     first_name      VARCHAR(50)  NOT NULL,
     last_name       VARCHAR(50)  NOT NULL,
     email           VARCHAR(150) NOT NULL UNIQUE,
+    password        VARCHAR(150) NOT NULL,
     phone           VARCHAR(25)  NULL,
     job_title       VARCHAR(100) NULL,
     department_id   INT NULL,
@@ -273,12 +274,12 @@ GO
 INSERT INTO departments (name, location) VALUES
 ('IT', 'Building A'), ('HR', 'Building B'), ('Finance', 'Building B'), ('Sales', 'Building C');
  
-INSERT INTO employees (first_name, last_name, email, job_title, department_id, role, hire_date) VALUES
-('Dana',  'Reyes',   'dana.reyes@example.com',   'IT Manager',         1, 'admin',      '2019-03-11'),
-('Marcus','Lee',     'marcus.lee@example.com',   'Support Technician', 1, 'technician', '2021-06-01'),
-('Priya', 'Shah',    'priya.shah@example.com',   'HR Specialist',      2, 'employee',   '2022-01-17'),
-('Tom',   'Nguyen',  'tom.nguyen@example.com',   'Accountant',         3, 'employee',   '2020-09-08'),
-('Elena', 'Garcia',  'elena.garcia@example.com', 'Sales Rep',          4, 'employee',   '2023-02-20');
+INSERT INTO employees (first_name, last_name, email, password, job_title, department_id, role, hire_date) VALUES
+('Dana',  'Reyes',   'dana.reyes@example.com',   'Testor',   'IT Manager',         1, 'admin',      '2019-03-11'),
+('Marcus','Lee',     'marcus.lee@example.com',   'stuff',   'Support Technician', 1, 'technician', '2021-06-01'),
+('Priya', 'Shah',    'priya.shah@example.com',   'Gah',   'HR Specialist',      2, 'employee',   '2022-01-17'),
+('Tom',   'Nguyen',  'tom.nguyen@example.com',   'like',   'Accountant',         3, 'employee',   '2020-09-08'),
+('Elena', 'Garcia',  'elena.garcia@example.com',   'garc', 'Sales Rep',          4, 'employee',   '2023-02-20');
  
 UPDATE employees SET manager_id = 1 WHERE employee_id = 2;
  

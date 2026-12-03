@@ -7,10 +7,10 @@ public static class DbSeeder
     {
         if (await db.Users.AnyAsync()) return;
         var users = new[] {
-            new AppUser { Name = "Alex Morgan", Email = "alex@example.test", Department = "Marketing", Role = "Employee" },
-            new AppUser { Name = "Jordan Lee", Email = "jordan@example.test", Department = "Finance", Role = "Employee" },
-            new AppUser { Name = "Sam Rivera", Email = "sam@example.test", Department = "Operations", Role = "Employee" },
-            new AppUser { Name = "Taylor Kim", Email = "taylor@example.test", Department = "IT", Role = "Admin" }
+            new AppUser { Name = "Alex Morgan", Email = "alex@example.test", Password = "Test", Department = "Marketing", Role = "Employee" },
+            new AppUser { Name = "Jordan Lee", Email = "jordan@example.test", Password = "Test1", Department = "Finance", Role = "Employee" },
+            new AppUser { Name = "Sam Rivera", Email = "sam@example.test", Password = "Test2", Department = "Operations", Role = "Employee" },
+            new AppUser { Name = "Taylor Kim", Email = "taylor@example.test", Password = "Admin", Department = "IT", Role = "Admin" }
         };
         db.Users.AddRange(users);
         var assets = new[] {
