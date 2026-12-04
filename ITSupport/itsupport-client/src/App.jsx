@@ -9,7 +9,7 @@ import './sage-cream-theme.css';
 
 //Code from https://www.educative.io/answers/build-an-ai-chatbot-with-react-and-openai-part-1
 //and https://www.educative.io/answers/build-an-ai-chatbot-with-react-and-openai-part-2 for chatbot
-const API_KEY = ""; // Make sure to protect this in production code
+const API_KEY = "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"; // Make sure to protect this in production code
 
 // Setting up context using system role
 const systemMessage = {
