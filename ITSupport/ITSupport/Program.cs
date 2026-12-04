@@ -12,7 +12,7 @@ builder.Services.AddCors(options => options.AddPolicy("ReactDev", policy =>
     policy.WithOrigins("http://localhost:5173").AllowAnyHeader().AllowAnyMethod()));
 
 //Code from https://www.c-sharpcorner.com/article/how-to-implement-authentication-in-react-with-net-core-backend
-builder.Services.AddAuthentication("Bearer")
+/*builder.Services.AddAuthentication("Bearer")
     .AddJwtBearer("Bearer", options =>
      {
          options.TokenValidationParameters = new TokenValidationParameters
@@ -27,14 +27,15 @@ builder.Services.AddAuthentication("Bearer")
                  Encoding.UTF8.GetBytes(builder.Configuration["Jwt:Key"]))
          };
      });
-builder.Services.AddAuthorization();
+builder.Services.AddAuthorization();*/
 
 var app = builder.Build();
 app.UseCors("ReactDev");
 app.MapControllers();
 
-app.UseAuthentication();
-app.UseAuthorization();
+/*app.UseAuthentication();
+app.UseAuthorization();*/
+
 // Demo convenience: create tables and seed sample records on first run.
 // For production, use EF Core migrations instead of EnsureCreated.
 using (var scope = app.Services.CreateScope())

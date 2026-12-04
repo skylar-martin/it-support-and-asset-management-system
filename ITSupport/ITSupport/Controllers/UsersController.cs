@@ -7,5 +7,5 @@ public class UsersController(ITSupportDbContext db) : ControllerBase
 {
     [HttpGet]
     public async Task<IActionResult> Get() => Ok(await db.Users.AsNoTracking()
-        .OrderBy(u => u.Id).Select(u => new { u.Id, u.Name, u.Email, u.Password, u.Department, u.Role }).ToListAsync());
+        .OrderBy(u => u.Id).Select(u => new { u.Id, u.Name, u.Email, u.Department, u.Role }).ToListAsync());
 }

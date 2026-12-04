@@ -1,14 +1,15 @@
 ﻿//Code from previous group project I worked on where I did the Authentication part. Needs modifacation to fit in the program.
 using Microsoft.IdentityModel.Tokens;
 using System.IdentityModel.Tokens.Jwt;
+using ITSupport.API.Models;
 using System.Security.Claims;
 using System.Text;
 
 namespace ITSupport.Services
 {
-    public class JwtService
+    /*public class JwtService
     {
-        public string GenerateToken(User user, IList<string> roles)
+        public string GenerateToken(AppUser user, IList<string> roles)
         {
             var jwtCfg = config.GetSection("JwtSettings");
             var key = new SymmetricSecurityKey(
@@ -34,5 +35,5 @@ namespace ITSupport.Services
 
             return new JwtSecurityTokenHandler().WriteToken(token);
         }
-    }
+    } */
 }
